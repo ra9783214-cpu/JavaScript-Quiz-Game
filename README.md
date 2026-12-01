@@ -22,7 +22,7 @@ quiz-game/
 └── README.md    # Project documentation
 ```
 
-## How to Run
+
 
 ### Option 1: HTML page
 1. Keep `index.html`, `style.css` and `quiz.js` in the same folder.
@@ -41,14 +41,4 @@ quiz-game/
 
 Arrays, objects, `for` loops, functions, `if-else` conditionals, DOM events, `prompt()`, `alert()`, `toLowerCase()`, `trim()`.
 
-## Possible Improvements
 
-- Add more questions
-- Multiple-choice options
-- Timer for each question
-- Hints for wrong answers
-- High scores with `localStorage`
-
-## Submission
-
-Push all files to a GitHub repository and share the link with the faculty.
