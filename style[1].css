@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+  padding: 20px;
+}
+
+.card {
+  background: #ffffff;
+  max-width: 480px;
+  width: 100%;
+  padding: 32px 28px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+h1 {
+  color: #312e81;
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.info {
+  text-align: left;
+  margin: 0 0 24px 20px;
+  color: #374151;
+  line-height: 1.7;
+}
+
+.btn {
+  background: #4f46e5;
+  color: #ffffff;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1.05rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  background: #4338ca;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.hint {
+  margin-top: 18px;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+code {
+  background: #eef2ff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #4338ca;
+}
+
+/* ---------- Quiz screens ---------- */
+.hidden {
+  display: none !important;
+}
+
+.progress-row {
+  text-align: left;
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+#progressFill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #4f46e5, #9333ea);
+  transition: width 0.3s ease;
+}
+
+.question {
+  color: #1f2937;
+  font-size: 1.3rem;
+  line-height: 1.4;
+  margin-bottom: 18px;
+}
+
+.answer {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  border: 2px solid #d1d5db;
+  border-radius: 10px;
+  outline: none;
+  margin-bottom: 14px;
+}
+
+.answer:focus {
+  border-color: #4f46e5;
+}
+
+.feedback {
+  min-height: 24px;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.feedback.correct {
+  color: #16a34a;
+}
+
+.feedback.wrong {
+  color: #dc2626;
+}
+
+.score {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #4f46e5;
+  margin: 6px 0 10px;
+}
+
+.result-msg {
+  color: #374151;
+  margin-bottom: 22px;
+}

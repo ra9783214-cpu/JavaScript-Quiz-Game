@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Quiz Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+
+    <!-- Start screen -->
+    <section id="startScreen">
+      <h1>JavaScript Quiz Game</h1>
+      <p class="subtitle">Arrays, Loops, Conditionals &amp; Functions</p>
+      <ul class="info">
+        <li>Answer each question by typing in the box.</li>
+        <li>You get instant feedback after every answer.</li>
+        <li>Your final score is shown at the end.</li>
+      </ul>
+      <button id="startBtn" class="btn">Start Quiz</button>
+    </section>
+
+    <!-- Quiz screen -->
+    <section id="quizScreen" class="hidden">
+      <div class="progress-row">
+        <span id="progressText">Question 1</span>
+      </div>
+      <div class="progress-bar"><div id="progressFill"></div></div>
+
+      <h2 id="questionText" class="question"></h2>
+      <input id="answerInput" class="answer" type="text" placeholder="Type your answer here" autocomplete="off" />
+
+      <p id="feedback" class="feedback"></p>
+
+      <button id="submitBtn" class="btn">Submit Answer</button>
+      <button id="nextBtn" class="btn hidden">Next Question</button>
+    </section>
+
+    <!-- Result screen -->
+    <section id="resultScreen" class="hidden">
+      <h1>Quiz Finished!</h1>
+      <p class="subtitle">Your score</p>
+      <p id="scoreText" class="score">0 / 0</p>
+      <p id="resultMsg" class="result-msg"></p>
+      <button id="restartBtn" class="btn">Play Again</button>
+    </section>
+
+  </main>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
